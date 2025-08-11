@@ -144,4 +144,4 @@ Once you click the button "Create" you will have a new, separate dashboard to he
 [Formatting your document](https://help.ellipsus.com/en/articles/8279050-frequently-asked-questions)  
 [Creating and merging drafts](https://help.ellipsus.com/en/articles/8279033-create-and-merge-drafts)
 
-### Have any questions? Let's get in touch! [isa.fran1314@gmail.com](mailto:isa.fran1314@gmail.com)
+Have any questions? Let's get in touch! [isa.fran1314@gmail.com](mailto:isa.fran1314@gmail.com)
