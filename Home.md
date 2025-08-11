@@ -43,3 +43,15 @@ Here you will able to choose between four options:
  * "Import Markdown" if you have a .md document you'd like to work with
  * "Folders" if you want to organize your documents into folders
 
+### Blank document
+
+A blank document will require a title, which you can input in the "Document name" text area. You can also add a description if you want, but it's not required.
+
+<p align="center">
+  <img 
+    width="671" 
+    height="610" 
+    alt="image" 
+    src="https://github.com/user-attachments/assets/df048d65-a776-452d-b71b-f13902657f67" 
+  />
+</p>
