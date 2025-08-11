@@ -78,15 +78,6 @@ There are multiple templates you can choose from. Each of them will contain diff
 
 >Tip: If there's not a template for your needs, you can always suggest one to the Ellipsus team!
 
-<p align="center">
-  <img 
-    width="2497" 
-    height="1275" 
-    alt="image" 
-    src="https://github.com/user-attachments/assets/a146e083-2a99-4fcd-92ab-58fc19026739" 
-  />
-</p>
-
 Next steps:
 
 [Featuring your ideas to the Ellipsus team](https://feedback.ellipsus.com/b/k06kj9mx/feature-ideas?sortBy=vote_count&topic=topic_9v6r5rzv)  
@@ -95,16 +86,6 @@ Next steps:
 ### Import Markdown
 
 If you already have a .md document you'd like to work on, you can just import it! Clicking this option will open your media manager, where you can choose the .md file you need.
-
-
-<p align="center">
-  <img 
-    width="2109" 
-    height="975" 
-    alt="image" 
-    src="https://github.com/user-attachments/assets/273e7589-24cb-4f5a-8e82-879f9ae810fc" 
-  />
-</p>
 
 Once you've uploaded it, the next message will appear at the bottom right corner of your screen.
 
