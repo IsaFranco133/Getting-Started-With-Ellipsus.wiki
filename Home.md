@@ -1,6 +1,6 @@
 # The beginner's guide for Ellipsus!
 
-> _Disclaimer: I have no formal connections with the Ellipsus team. This guide was made entirely for my own learning purposes, and might not be completely faithful to the original documentation. Some of the external links inlcuded in this document are just included for demonstrative effects, and will take you to a random Ellipsus page._
+> _Disclaimer: I have no formal connections to the Ellipsus team. This guide was made entirely for my own learning purposes, and might not be completely faithful to the original documentation. Some of the external links inlcuded in this document are just included for demonstrative effects, and will take you to a random Ellipsus page._
 
 ## What is Ellipsus?
 
